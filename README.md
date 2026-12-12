@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hola, soy Ramiro Picabea
 
-<!--
-**ramiropicabea/ramiropicabea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de último año de la Licenciatura en Ciencia de Datos (Universidad Siglo 21) enfocado en **Business Intelligence, Data Analytics y Reporting**.
 
-Here are some ideas to get you started:
+**Herramientas principales:**
+- **Análisis y Reportes:** Microsoft Excel 365 (Power Query, modelado de datos, dashboards)
+- **Visualización y BI:** Power BI (Modelo Estrella, DAX, Power Query)
+- **Bases de Datos:** SQL (MySQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Proyectos destacados:**
+- *(En desarrollo)* Análisis Comercial y Logístico de E-Commerce (SQL + Power BI)
+- *(En desarrollo)* Control Presupuestario y Flujo de Caja Multimoneda (Excel + SQL + Power BI)
+
+**Contacto:** [LinkedIn](TU_LINK_AQUI) | [Email](mailto:TU_MAIL_AQUI)
